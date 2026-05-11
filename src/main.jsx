@@ -1,9 +1,10 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import { RouterProvider } from 'react-router-dom'
-import './Styles/Constant.css'
-import './Styles/Main.css'
-import { router } from "./App"
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { RouterProvider } from "react-router-dom";
+import './Styles/constant.css';
+import './styles/main.css'
+import {router} from './App.jsx';
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <RouterProvider router={router} />

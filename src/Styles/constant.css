@@ -14,15 +14,26 @@
 }
 
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  --primary-color: #0a58ca;
-  --secondary-color: rgb(237, 240, 243);
-  --bg-color:  #2c2c2c;
+  --primary-color: #ffffff;
+  --secondary-color: #0b8f1a;
+  --orange-color: #f97316;
+  --calm-color: #666;
+  --text-color: #d1d5db;
   --white-color: #fff;
-  --sub-bg-color: #E4E4E7;
-  --text-color: #8d8b8b;
-  --semiblack-color: #504f4e;
+  --semiwhite-color: #e6cf9f;
+  --sub-bg-color: #6b7280;
+  --bg-color:rgba(0,0,0,0.1);
+  --fine-color: #ccc;
+  --blue-color:#5a6bc2;
+  --lightblue-color:#eef2ff;
+  --pink-color:#ff4f7d;
+  --light-color:#6d72de;
+  --darkblue-color:#2b5cff;
+  --gray-color:gray;
+  --semiblack-color:#333;
+  --red-color:#ff5a3c;
 }
+
 
 a {
   font-weight: 500;
